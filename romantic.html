@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RaffRan</title>
+    <link rel="stylesheet" href="romantic.css">
+</head>
+<body>
+    <div class="container">
+        <section class="slide slide1 active">
+            <div class="content">
+                <div class="text">
+                    <h1>You!</h1>
+                    <p>"You're the sun to the moon"</p>
+                    <p>"You're my ocean, painted blue"</p>
+                    <p>"You, i'm nothing without you"</p>
+                    <audio src="WhatsApp Audio 2025-10-18 at 9.51.06 PM.mp4" controls="true" ></audio>
+                </div>
+                <div class="image">
+                    <img src="IMG-20250927-WA0018.jpg" alt="raffranph1">
+                </div>
+            </div>
+        </section>
+        <section class="slide slide2">
+            <div class="content">
+                <div class="image">
+                    <img src="IMG-20251003-WA0026.jpg" alt="raffranph2">
+                </div>
+                <div class="text">
+                    <h1>ILYSB</h1>
+                    <p>"And you need to know"</p>
+                    <p>"That nobody could take your place"</p>
+                    <audio src="WhatsApp Audio 2025-10-18 at 9.52.07 PM.mp4" controls="true" loop></audio>
+                </div>
+            </div>
+        </section>
+    </div>
+    <div class="navigation">
+        <button onclick="showSlide(0)">Slide 1</button>
+        <button onclick="showSlide(1)">Slide 2</button>
+    </div>
+</body>
+    <script>
+        function showSlide(index) {
+            const slides = document.querySelectorAll('.slide');
+            slides.forEach((slide, i) => {
+                slide.classList.toggle('active', i === index);
+            });
+        }
+    </script>
+</html>
